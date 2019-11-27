@@ -61,7 +61,7 @@ Password
 true
 ```
 
-# POS Mining as a delegate miner
+# POS Mining as a delegate miner - POS 挖矿(作为代理矿工)
 
 The POS Mining works depending on the POW mining, which is operated by a delegate miner.
 To be a delegate miner, you must be a normal miner first. see the above section(POW Mining).
