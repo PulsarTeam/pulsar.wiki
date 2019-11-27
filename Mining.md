@@ -29,9 +29,9 @@ Note that mining for real pulsar only makes sense if you are in sync with the ne
 请注意只有与主网实时同步时才能挖到真正的pulsar。 (因此会在共识的区块之上挖矿)。 因此，pulsar区块链的downloader/synchroniser 将会延迟挖矿，直到同步已完成。 此后挖矿会自动启动，除非你使用命令 `miner.stop()`手动停止挖矿。
 
 
-In order to earn pulsar you must have your **coinbase** address set. This coinbase defaults to your primary account. If you don't have an etherbase address, then `geth --mine` will not start up.
+In order to earn pulsar you must have your **coinbase** address set. This coinbase defaults to your primary account. If you don't have an coinbase address, then `pulsar --mine` will not start up.
 
-为了获得pulsar，你必须设置好 **coinbase** 地址。coinbase 默认为你的第一个账户地址。
+为了获得pulsar，你必须设置好 **coinbase** 地址。coinbase 默认为你的第一个账户地址。如果没有coinbase地址，`pulsar --mine` 将不会启动。
 
 If there were no address in this node, you should create one, which would be set to coinbase automatically.
 
